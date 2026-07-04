@@ -1,0 +1,24 @@
+# Sign Form
+
+A clean and responsive sign-up/login form built using **HTML**, **CSS**, and **JavaScript**.
+
+## ✨ Features
+- Responsive design that works across mobile, tablet, and desktop
+- Real-time form validation (email format, password strength, required fields)
+- Toggle between Sign Up and Login views
+- Clean, modern UI with smooth transitions and hover effects
+- Pure vanilla JavaScript — no frameworks or libraries used
+
+## 🛠️ Built With
+- HTML5
+- CSS3 (Flexbox/Grid)
+- JavaScript 
+
+## 🎯 What I Learned
+- Structuring semantic, accessible forms
+- Writing JS validation logic without external libraries
+- Handling UI state (switching between login/signup forms)
+- Improving CSS skills with animations and responsive layouts
+
+## 🔗 Live Demo 
+signup-form-seven-jade.vercel.app

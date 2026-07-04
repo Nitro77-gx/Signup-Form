@@ -3,8 +3,6 @@ var emailInput = document.getElementById("email");
 var passwordInput = document.getElementById("password");
 var signupBtn = document.getElementById("signupBtn");
 
-var signupBtn = document.getElementById("signupBtn");
-
 signupBtn.addEventListener("click", function (event) {
 
     event.preventDefault();
